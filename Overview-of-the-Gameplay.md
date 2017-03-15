@@ -1,0 +1,4 @@
+<h1> Overview of the Gameplay </h1>
+<p>
+Battleship is generally a guessing game which is usually played with two players. This was played from earlier days of the world war I which was popular playing using paper and pencil. The next generation used to play it with plastic boards and now using electronic versions such as video games. This is played inside ruled grids and the ships are marked on it. Basically one player gets the chance to shoot first and the other player gets the chance after. The number of ships allowed for the both players is the same. The game is played in several rounds. The final objective of the game is to destroy the opposition fleet of ships.
+</p>
