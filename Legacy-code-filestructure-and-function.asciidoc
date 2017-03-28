@@ -1,4 +1,5 @@
-\---battleships\n
+----
+\---battleships
     +---bin
     |   \---Debug
     |       \---Resources
