@@ -1,11 +1,11 @@
 Features (not fixes) to be considered for the project.
 
-*Mute button
+* Mute button
 
-*Background
+* Background
 
-*Blitz mode (time limit) 
+* Blitz mode (time limit) 
 
-*Extreme difficulty 
-* Less or more ships
-* Hidden hits
+* Extreme difficulty 
+** Less or more ships
+** Hidden hits
