@@ -1,1 +1,0 @@
-Most files have very clear documentation with <summary> and <remarks> tags, as well as some comments. The only file lacking in proper documentation is gamelogic.vb, it only has a few comments, although it is only a small file so the documentation is probably adequate. 
