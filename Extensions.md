@@ -5,3 +5,5 @@ Features (not fixes) to be considered for the project.
 *Background
 
 *Blitz mode (time limit) 
+
+*Extreme difficulty 
