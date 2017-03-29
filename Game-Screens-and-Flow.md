@@ -1,1 +1,1 @@
-![Battleships prototype](https://puu.sh/uJNf0/f7fb7fbc16.png)
+![Battleships prototype](https://puu.sh/v1KXi/d1ea85b8c7.png)
