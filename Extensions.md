@@ -7,5 +7,5 @@ Features (not fixes) to be considered for the project.
 * Blitz mode (time limit) 
 
 * Extreme difficulty 
-** Less or more ships
-** Hidden hits
+* * Less or more ships
+* * Hidden hits
