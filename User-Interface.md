@@ -29,5 +29,5 @@ The player can pause the game or quit while playing by clicking ESC key and thre
 * Quit: to quit the game or close the game
 
 
-If the player win the game, the player will be able to input their name to record the score on the highest score board if the player applicable.
+If the player wins the game, the player will be able to input their name to record the score on the highest score board if the player applicable.
 
