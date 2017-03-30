@@ -1,5 +1,5 @@
 # In-code comments
-Most files have very clear documentation with '<summary>' and '<remarks>' tags, as well as some comments. The only file lacking in proper documentation is gamelogic.vb, it only has a few comments, although it is only a small file so the documentation is probably adequate. 
+Most files have very clear documentation with _summary_ and _remarks_ tags, as well as some comments. The only file lacking in proper documentation is gamelogic.vb, it only has a few comments, although it is only a small file so the documentation is probably adequate. 
 # External documentation
 Other than that, the program has a README file with system requirements and steps to get started.
 # Changes required
