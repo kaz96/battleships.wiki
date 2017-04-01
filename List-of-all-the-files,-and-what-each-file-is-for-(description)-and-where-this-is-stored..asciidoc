@@ -6,7 +6,7 @@
     |   clean.sh – This code will clean the code
     |   run.sh – To run the compiled program
     |   
-|       \---Resources
+    |       \---Resources
     |           |   highscores.txt – all the high score will add on this document.
     |           |   SwinGame.icns – Swingame icons.
     |           |   SwinGame.ico - Swingame icons.
