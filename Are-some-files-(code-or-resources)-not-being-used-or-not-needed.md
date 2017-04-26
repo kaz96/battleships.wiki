@@ -7,6 +7,7 @@
             
 2.FONTS - Mavern_pro_regular.ttf
 
-3. SOUND - Watershot.
+3. SOUND - Watershot and siren.
+
 ## IN sources 
 ###  the function which is not being used which is explosion.
