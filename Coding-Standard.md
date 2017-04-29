@@ -25,3 +25,7 @@ using // for making comment between the code and always commenting on the separa
 7. Always defined variable on the top of the class.
 
 8. Always use && and || to avoid confusion.
+
+# some other naming convention we need to know for coding standard.
+* Naming convention - we will be using camel case for the variables and uppercase for the variables /procedure and methods.
+*Code documentation - we will be using XML base comment for showing functions, procedures and modules.
