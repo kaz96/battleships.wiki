@@ -13,3 +13,6 @@ Features (not fixes) to be considered for the project.
 * Adding cheats
 
 * Changing the background and popping a message when the player wins the game.
+
+*Attack Random position
+
